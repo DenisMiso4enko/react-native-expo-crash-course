@@ -2,6 +2,10 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+## Учебная документация
+
+Для подробного разбора структуры проекта, экранов, компонентов, state, props, навигации, выбора изображений, стикеров и сохранения результата смотри [`LEARNING_GUIDE.md`](./LEARNING_GUIDE.md).
+
 ## Get started
 
 1. Install dependencies
